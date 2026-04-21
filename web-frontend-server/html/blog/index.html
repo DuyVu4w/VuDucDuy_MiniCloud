@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Blog - Bootstrap Version</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f1f1;
+        }
+        
+        h1, h2 {
+            font-family: 'Playfair+Display', serif;
+        }
+
+        .header-section {
+            padding: 80px 0;
+            background: #fff;
+            margin-bottom: 50px;
+        }
+
+        /* Tùy chỉnh Card theo mẫu */
+        .travel-card {
+            border: none;
+            background: transparent;
+            margin-bottom: 80px;
+            align-items: center;
+        }
+
+        .card-img-wrapper {
+            overflow: hidden;
+            border-radius: 4px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .card-img-wrapper img {
+            transition: transform 0.5s ease;
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .travel-card:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Nút bấm màu vàng đặc trưng */
+        .btn-custom {
+            background-color: #ffcc00;
+            color: #000;
+            font-weight: 700;
+            border-radius: 0;
+            padding: 12px 35px;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            border: none;
+        }
+
+        .btn-custom:hover {
+            background-color: #e6b800;
+            color: #000;
+        }
+
+        .location-tag {
+            color: #ffcc00;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-section text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Journey Begins</h1>
+            <p class="lead text-muted">Trải nghiệm những vùng đất mới qua góc nhìn chi tiết.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <div class="row travel-card">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <div class="card-img-wrapper">
+                    <img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXcC8BqRd3dQDZ0rX8FIaNMrgHjw8sXnOFBrpq__8R8huWT-jTYZxOUlaBR4DvuCujhHxLOuCoLpgeRj8dU4WkQTg9c0ef694siFKvJIrcyACJSt3UPHrzqBoM2-VF_PWVqAhsIC?key=TCTrv8-ygWY9BD7udLEchUqO" alt="Tibet">
+                </div>
+            </div>
+            <div class="col-md-5 offset-md-1">
+                <span class="location-tag">New Adventure</span>
+                <h2 class="mb-4">A Simply Perfect Place To Get Lost</h2>
+                <p class="text-secondary mb-4">Tự thưởng cho bản thân một chuyến hành trình tìm lại chính mình. Ghé thăm vùng đất huyền bí Tây Tạng và bắt đầu cuộc phiêu lưu tâm linh của bạn. Chúng tôi hứa bạn sẽ tận hưởng từng bước chân mình đi qua.</p>
+                <a href="blog1.html" class="btn btn-custom">See More</a>
+            </div>
+        </div>
+
+        <div class="row travel-card flex-md-row-reverse">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <div class="card-img-wrapper">
+                    <img src="https://media.architecturaldigest.com/photos/67acb9b0339bcbaaadeb91b5/16:9/w_1920,c_limit/GettyImages-873536102.jpg" alt="India">
+                </div>
+            </div>
+            <div class="col-md-5 offset-md-1">
+                <span class="location-tag">Cultural Trip</span>
+                <h2 class="mb-4">Taj Mahal: A Symbol of Love</h2>
+                <p class="text-secondary mb-4">Khám phá kiệt tác kiến trúc tại Agra, Ấn Độ. Với vẻ đẹp tráng lệ và câu chuyện tình yêu vĩnh cửu, Taj Mahal là điểm đến không thể bỏ qua cho những ai yêu thích lịch sử và nghệ thuật.</p>
+                <a href="blog2.html" class="btn btn-custom">See More</a>
+            </div>
+        </div>
+
+        <div class="row travel-card">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <div class="card-img-wrapper">
+                    <img src="https://cdn.audleytravel.com/1050/749/79/15986030-interlaken.webp" alt="Switzerland">
+                </div>
+            </div>
+            <div class="col-md-5 offset-md-1">
+                <span class="location-tag">Nature Escape</span>
+                <h2 class="mb-4">Interlaken: The Heart of Alps</h2>
+                <p class="text-secondary mb-4">Nằm giữa hai hồ nước tuyệt đẹp tại Thụy Sĩ, Interlaken là thiên đường cho các hoạt động ngoài trời từ nhảy dù đến leo núi, mang lại cảm giác tự do tuyệt đối giữa thiên nhiên hùng vĩ.</p>
+                <a href="blog3.html" class="btn btn-custom">See More</a>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="py-5 bg-dark text-white text-center mt-5">
+        <p class="mb-0">&copy; 2026 Travel Journey. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

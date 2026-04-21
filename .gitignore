@@ -1,0 +1,36 @@
+# === Docker & OS ===
+.DS_Store
+Thumbs.db
+*.log
+docker-compose.override.yml
+
+# === Python (cho thư mục /app) ===
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env
+
+# === Service Data Directories ===
+relational-database-server/data/
+object-storage-server/data/*
+!object-storage-server/data/.gitkeep
+authentication-identity-server/data/
+
+# === Monitoring (Grafana & Prometheus) ===
+# Loại bỏ các dữ liệu lưu trữ động của database đo lường
+monitoring-grafana-dashboard-server/data/
+monitoring-prometheus-server/data/
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+
+# === Node / JS (Nếu có) ===
+node_modules/
+dist/
+build/
+.npm/

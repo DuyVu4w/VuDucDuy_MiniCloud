@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Danh sách sinh viên</title>
+    <style>
+        /* CSS để làm bảng đẹp giống trong ảnh của bạn */
+        body { font-family: sans-serif; padding: 20px; }
+        h2 { color: #5d2de2; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; border-radius: 8px; overflow: hidden; }
+        th { background-color: #5d2de2; color: white; padding: 12px; text-align: left; }
+        td { padding: 12px; border-bottom: 1px solid #eee; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+    </style>
+</head>
+<body>
+    <h2>Danh sách sinh viên (JSON)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Major</th>
+                <th>GPA</th>
+            </tr>
+        </thead>
+        <tbody id="student-table">
+            </tbody>
+    </table>
+
+    <script>
+        // Gọi API từ Backend qua Proxy
+        fetch('/api/student')
+            .then(response => response.json())
+            .then(data => {
+                const tableBody = document.getElementById('student-table');
+                data.forEach(student => {
+                    const row = `<tr>
+                        <td>${student.id}</td>
+                        <td>${student.name}</td>
+                        <td>${student.major}</td>
+                        <td>${student.gpa}</td>
+                    </tr>`;
+                    tableBody.innerHTML += row;
+                });
+            })
+            .catch(error => console.error('Lỗi khi lấy dữ liệu:', error));
+    </script>
+</body>
+</html>

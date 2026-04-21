@@ -1,0 +1,45 @@
+# Python virtual environment
+.venv
+venv
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+.env.local
+
+# Git
+.git
+.gitignore
+
+# VS Code & IDEs
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.yml
+docker-compose.override.yml
+Dockerfile
+
+# Node
+node_modules/
+dist/
+build/
+.npm/
+
+# README
+README.md

@@ -1,0 +1,16 @@
+global:
+  scrape_interval: 15s # Thời gian giãn cách giữa mỗi lần lấy metrics
+
+scrape_configs:
+  - job_name: 'node' # Giám sát tài nguyên máy chủ (CPU, RAM)
+    static_configs:
+      - targets: ['monitoring-node-exporter-server:9100']
+
+  # --- Yêu cầu nang cao-
+  - job_name: 'web' # Tên công việc giám sát hệ thống Web
+    static_configs:
+      - targets: ['web-frontend-server:80'] # target web container
+  
+  - job_name: 'web-2'
+    static_configs:
+      - targets: ['web-exporter:9113']
